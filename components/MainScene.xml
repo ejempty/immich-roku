@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="MainScene" extends="Scene">
+  <interface>
+    <field id="launchAlbumId" type="string" />
+  </interface>
+  <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
+  <script type="text/brightscript" uri="pkg:/source/Config.brs" />
+  <children>
+    <Rectangle id="bg" color="0x101014FF" width="1920" height="1080" />
+    <Group id="root" />
+    <Label id="toast" translation="[60,40]" visible="false" color="0xFFFFFFFF" />
+  </children>
+</component>

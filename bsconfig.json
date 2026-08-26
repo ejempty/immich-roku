@@ -1,0 +1,5 @@
+{
+  "rootDir": ".",
+  "createPackage": false,
+  "copyToStaging": false
+}

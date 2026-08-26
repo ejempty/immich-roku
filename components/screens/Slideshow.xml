@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="Slideshow" extends="Group">
+  <interface>
+    <field id="task" type="node" />
+    <field id="baseUrl" type="string" />
+    <field id="apiKey" type="string" />
+    <field id="albumId" type="string" />
+    <field id="exitSlideshow" type="boolean" alwaysNotify="true" />
+  </interface>
+  <script type="text/brightscript" uri="pkg:/components/screens/Slideshow.brs" />
+  <script type="text/brightscript" uri="pkg:/source/ImmichApi.brs" />
+  <children>
+    <Rectangle id="bg" width="1920" height="1080" color="0x000000FF" />
+    <Poster id="img" width="1920" height="1080" loadDisplayMode="scaleToFit" />
+    <Video id="video" width="1920" height="1080" visible="false"
+           enableUI="false" />
+    <Rectangle id="scrim" width="1920" height="120" translation="[0,960]"
+               color="0x000000AA" visible="false" />
+    <Label id="caption" translation="[60,990]" width="1400" color="0xFFFFFFFF"
+           visible="false">
+      <Font role="font" uri="font:SystemFontFile" size="30" />
+    </Label>
+    <Label id="pausedTag" text="❚❚ Paused" translation="[1680,40]"
+           color="0xFFFFFFFF" visible="false">
+      <Font role="font" uri="font:BoldSystemFontFile" size="34" />
+    </Label>
+    <Label id="status" text="Loading album..." translation="[820,520]"
+           color="0xFFFFFFFF">
+      <Font role="font" uri="font:SystemFontFile" size="34" />
+    </Label>
+    <Timer id="timer" repeat="true" duration="6" />
+  </children>
+</component>
